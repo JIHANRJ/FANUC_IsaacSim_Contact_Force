@@ -167,18 +167,6 @@ A demonstration video is included in this repository showing:
 
 ---
 
-## Future Work
-
-This project serves as the first step towards a FANUC digital twin. Future work includes:
-
-- Six-axis Force/Torque sensor (`geometry_msgs/WrenchStamped`)
-- Gripper integration
-- Pick-and-place simulation
-- FANUC ROBOGUIDE integration
-- Physics-based feedback to industrial robot programs
-- Virtual sensing for digital twin applications
-
----
 
 ## Acknowledgements
 
