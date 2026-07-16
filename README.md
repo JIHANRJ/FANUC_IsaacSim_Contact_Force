@@ -4,6 +4,8 @@ This project demonstrates how to read **contact force** from a FANUC CRX robot i
 
 The robot is controlled from **MoveIt**, while Isaac Sim computes the physical contact forces using the built-in Contact Sensor.
 
+![Read Contact Sensor Node](Reference_Images_Video/Read_Contact_Sensor_Node.png)
+
 ---
 
 ## Environment
@@ -135,11 +137,13 @@ This synchronizes the robot motion from ROS 2 into Isaac Sim.
 
 ### Contact Force Publishing
 
+![Read Contact Sensor Node](Reference_Images_Video/Read_Contact_Sensor_Node.png)
+
 ```text
 On Playback Tick
         │
         ▼
-Isaac Read Contact Sensor
+Read Contact Sensor Node
         │
         ▼
 ROS2 Publisher
